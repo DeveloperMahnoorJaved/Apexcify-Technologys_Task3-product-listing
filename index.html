@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apexcify Technologies | Cute Store</title><link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@300;400;700&family=Dancing+Script:wght@400;500;600;700&family=Fredoka+One&family=Nunito:wght@200;300;400;500;600;700&family=Pacifico&family=Patrick+Hand&family=Shadows+Into+Light&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+ 
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="logo-text">Apexcify Technologys</div>
+            </div>
+            
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="container">
+        <section class="welcome">
+            <h1>🎀 Cute Products Collection</h1>
+            <p>Discover adorable items that spark joy! Each product is carefully selected for its charm and quality.</p>
+        </section>
+
+       
+        <section class="products-grid" id="productsGrid">
+        
+        </section>
+    </main>
+
+ 
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Product Details</h2>
+                <button class="close-modal" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+            
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-dashboard" id="cartDashboard">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Your Cart</h3>
+            <button class="close-modal" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <div class="empty-cart" id="emptyCart">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Your cart is empty</p>
+                <p>Add some cute products!</p>
+            </div>
+         
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="cart-total-amount" id="cartTotal">$0.00</span>
+            </div>
+            <button class="checkout-btn">Checkout Now</button>
+        </div>
+    </div>
+
+
+    <div class="overlay" id="overlay"></div>
+
+  
+    <footer class="footer">
+        <p>© 2024 Apexcify Technologys. All cuteness reserved. 🎀</p>
+    </footer>
+</body><script src="script.js"></script>
+</html>
